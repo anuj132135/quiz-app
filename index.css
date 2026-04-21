@@ -1,0 +1,214 @@
+body {
+  margin: auto;
+  padding: 0;
+  background-image: url(Images/bgimage.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: var(--secondary-color);
+  font-family: "Kanit", sans-serif;
+  font-weight: 100;
+}
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: rgb(214, 112, 240);
+  --secondary-color: white;
+  --gradient-color: linear-gradient(
+    to right,
+    rgb(214, 112, 240),
+    rgb(73, 73, 227)
+  );
+}
+
+header {
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  border-bottom: 2px solid;
+  border-image: var(--gradient-color);
+  border-image-slice: 1;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+header a {
+  text-decoration: none;
+}
+
+.user_btn {
+  display: block;
+  height: 2rem;
+  width: 4rem;
+  background: transparent;
+  color: var(--secondary-color);
+  border: 2px solid var(--secondary-color);
+  border-radius: 5px;
+}
+
+.user_btn:hover {
+  background: var(--gradient-color);
+  color: var(--secondary-color);
+  border: 2px solid var(--secondary-color);
+}
+
+main {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+main h2 {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 3rem;
+}
+main h1 {
+  font-size: 5rem;
+  background: var(--gradient-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+main p {
+  text-align: center;
+}
+.quiz-container {
+  text-align: center;
+}
+
+.quiz-container h1 {
+  font-size: 8rem;
+  color: var(--primary-color);
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+.quiz-container h2 {
+  font-size: 4rem;
+}
+
+.quizes {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.quizes div {
+  height: 20rem;
+  width: 25%;
+  margin: 5rem 0;
+  margin: 2rem;
+  box-shadow: 0px 0px 5px var(--secondary-color);
+}
+
+.quizes div img {
+    width: 70%;
+    height: 12rem;
+    margin-top: 1rem;
+}
+
+.quizes div h3 {
+  font-size: 3rem;
+  text-transform: capitalize;
+}
+
+
+
+
+
+/* For mobilea */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .logo{
+    font-size: 1.5rem;
+  }
+  main h2{
+    font-size: 2rem;
+  }
+  main h1{
+    font-size: 3rem;
+    text-align: center;
+  }
+  .quiz-container h1{
+    font-size: 3rem;
+  }
+  .quiz-container h2{
+    font-size: 2rem;
+  }
+  .quizes{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .quizes div{
+    width: 80%;
+  }
+  .quizes div h3{
+    font-size: 2rem;
+    margin: 2rem 0 0 0;
+  }
+}
+
+/* For Tablets */
+@media (min-width: 481px) and (max-width: 767px) {
+  body {
+    font-size: 16px;
+  }
+  .logo{
+    font-size: 1.5rem;
+  }
+  main h2{
+    font-size: 3rem;
+  }
+  main h1{
+    font-size: 4rem;
+    text-align: center;
+  }
+  .quiz-container h1{
+    font-size: 4rem;
+  }
+  .quiz-container h2{
+    font-size: 3rem;
+  }
+  .quizes{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .quizes div{
+    width: 80%;
+    margin: 6rem;
+  }
+  .quizes div img{
+    width: 60%;
+  }
+  .quizes div h3{
+    font-size: 3rem;
+    margin: 1rem 0;
+  }
+}
+
+/* For Laptops */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  body {
+    font-size: 18px;
+  }
+  .quizes div img{
+    width: 100%;
+  }
+}

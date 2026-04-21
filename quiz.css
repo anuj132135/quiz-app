@@ -1,0 +1,305 @@
+body {
+    margin: auto;
+    padding: 0;
+    background-image: url(Images/bgimage.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--secondary-color);
+    font-family: "Kanit", sans-serif;
+    font-weight: 100;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: rgb(214, 112, 240);
+    --secondary-color: white;
+    --gradient-color: linear-gradient(to right, rgb(214, 112, 240), rgb(73, 73, 227));
+}
+
+header {
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    border-bottom: 2px solid;
+    border-image: var(--gradient-color);
+    border-image-slice: 1;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+header a {
+    text-decoration: none;
+}
+
+.user_btn {
+    display: block;
+    height: 2rem;
+    width: 4rem;
+    background: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+}
+
+.user_btn:hover {
+    background: var(--gradient-color);
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+
+}
+
+.logo{
+    font-size: 2rem;
+    font-weight: 500;
+}
+.question{
+    font-weight: normal;
+    padding: 2rem;
+}
+form{
+    font-weight: normal;
+    padding: 0rem 5rem;
+}
+form li{
+    margin: 4rem 0rem 4rem 0rem;
+    font-size: 1.5rem;
+    font-weight: 300;
+    list-style-type: none;
+    border-radius: 20px;
+}
+
+form input[type='radio']{
+    transform: scale(2);
+    margin: 1rem;
+    border: none;
+    background-color: transparent;
+    color: green;
+}
+.button{
+    display: flex;
+    justify-content:space-between
+}
+form input[type='submit']{
+    background-color: green;
+    height: 2.5rem;
+    width: 6rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+
+}
+#back{
+    background-color: transparent;
+    color: var(--primary-color);
+    height: 2.5rem;
+    width: 6rem;
+    font-size: 1.2rem;
+    border: 2px solid;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 1rem;
+    font-weight: bold;
+
+}
+form input[type='reset']{
+    background-color: red;
+    height: 2.5rem;
+    width: 6rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+#cong{
+    text-align: center;
+    font-size: 4rem;
+    margin-top: 4rem;
+    color: rgb(53, 254, 53);
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#gt_crt{
+    margin: 2rem;
+    padding: 1rem;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1;
+}
+.form_body{
+    height: 100vh;
+    width: 100vw;
+    background: rgba(37, 36, 36, 0.5);
+    backdrop-filter: blur(10px); 
+    position: absolute;
+    z-index: 5;
+    display: none;
+
+}
+#form{
+    width: 20rem;
+    padding: 2.5rem;
+    border: 2px solid ;
+    border-radius: 10px;
+    position: absolute;
+    top: 30vh;
+    right: calc(50vw - 10rem);
+    color: var(--secondary-color);
+    background-color: rgb(31, 31, 31);
+}
+#form label, #form  input{
+    margin: 1rem 0;
+}
+#form input{
+    width: 100%;
+    height: 1.8rem;
+    outline: none;
+}
+#form span{
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+    pointer-events: auto; 
+}
+#form span:hover{
+    color:red;
+}
+#form input[type='submit']{
+    background-color: var(--primary-color);
+    height: 2rem;
+
+}
+.certificate{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+.certificate img{
+    height: 30rem;
+    position: relative;
+}
+.certificate button{
+   height: 4rem;
+   margin: 2rem;
+   border-radius: 10px;
+   background-color: var(--primary-color);
+   cursor: pointer;
+}
+.certificate button a{
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+#gotohome{
+    display: inline-block;
+    background-color: green;
+    border: none;
+    color:white;
+}
+
+
+
+
+
+
+
+/* For mobilea */
+@media (max-width: 480px) {
+    body {
+      font-size: 14px;
+    }
+    .logo{
+      font-size: 1.5rem;
+    }
+    form{
+        padding: 2rem;
+    }
+    .question{
+        font-size: 1.5rem;
+        padding-bottom: 1rem;
+    }
+    form li{
+        margin: 1rem 0;
+        padding: 5px;
+        font-size: 1rem;
+        text-wrap: nowrap;
+    }
+    form li label{
+        text-wrap: wrap;
+
+    }
+    #back, form input[type="submit"],form input[type="reset"] {
+        margin: 1rem 1rem 0rem 0rem;
+    }
+
+    #cong{
+        font-size: 2rem;
+    }
+    .certificate img{
+        height: 15rem;
+    }
+    .certificate button{
+        height: 3rem;
+    }
+    .certificate button a{
+        font-size: 0.8rem;
+    }
+  }
+  
+  /* For Tablets */
+  @media (min-width: 481px) and (max-width: 767px) {
+    body {
+      font-size: 16px;
+    }
+    .logo{
+      font-size: 1.5rem;
+    }
+    form li{
+        margin: 1rem 0;
+        padding: 5px;
+        font-size: 1rem;
+        text-wrap: nowrap;
+    }
+    form li label{
+        text-wrap: wrap;
+    }
+    #cong{
+        font-size: 3rem;
+    }
+    .certificate img{
+        height: 25rem;
+    }
+  
+  }
+  
+  /* For Laptops */
+  @media (min-width: 1025px) and (max-width: 1280px) {
+    body {
+      font-size: 18px;
+    }
+  
+  }
+  

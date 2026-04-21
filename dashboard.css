@@ -1,0 +1,148 @@
+body {
+    margin: auto;
+    padding: 0;
+    background-image: url(Images/bgimage.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--secondary-color);
+    font-family: "Kanit", sans-serif;
+    font-weight: 100;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: rgb(214, 112, 240);
+    --secondary-color: white;
+    --gradient-color: linear-gradient(to right, rgb(214, 112, 240), rgb(73, 73, 227));
+}
+header {
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background: var(--gradient-color);
+    clear: both;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 500;
+}
+.user_btn {
+    display: block;
+    padding: 5px 7px;
+    background: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+}
+aside{
+    float: left;
+    width: 20%;
+    height: 100vh;
+    position:sticky;
+    top: 0px;
+    background-color: rgb(54, 53, 53);
+}
+aside ul{
+    padding: 0;
+   
+}
+aside ul li{
+    list-style: none;
+}
+aside li a{
+    border-bottom: 2px solid;
+    padding-left: 1rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    height: 3rem;
+    text-decoration: none;
+    color: var(--secondary-color);
+    position: relative;
+}
+aside li a i{
+    position: absolute;
+    right: 1rem;
+    top: 10px;
+    font-size: 2rem;
+}
+.cat_list{
+    display: none;
+}
+.cat_list li a{
+    padding-left: 3rem;
+}
+
+main{
+    width: 80%;
+    float:right;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+nav h4{
+    margin: 0;
+}
+nav a{
+    text-decoration: none;;
+    color:var(--primary-color);
+
+}
+.dashboard{
+    display: flex;
+    justify-content:start;
+    flex-wrap: wrap;
+}
+.dashboard table{
+    width: 80%;
+    border: 2px solid;
+    margin: 1rem 7rem;
+}
+.dashboard table td{
+    padding: 1rem;
+    border: 2px solid;
+}
+.dashboard table th{
+    background-color: var(--primary-color);
+    padding: 1rem;
+    border: 2px solid;
+
+}
+.dashboard table tr:nth-child(2n){
+    background-color: grey;
+}
+.total_box a{
+    display: block;
+    text-decoration: none;
+    color:var(--secondary-color);
+    width: 17rem;
+    height: 10rem;
+    text-align: center;
+    padding: 2rem;
+}
+.total_box{
+    margin: 1rem;
+    border-radius: 5px ;
+    background-color: var(--primary-color);
+   
+}
+
+.total_box h1{
+    font-size: 3rem;
+    margin: 1rem;
+}
+.total_box h2{
+    text-transform: capitalize;
+}
